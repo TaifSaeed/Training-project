@@ -1,0 +1,145 @@
+  @font-face {
+                font-family: 'myfont';
+                src: url('../fonts/HacenTunisia.ttf');
+                font-weight: normal;
+                font-style: normal;
+              }
+
+              body{
+                font-family: 'myfont';
+              } 
+              
+              
+
+            #image-container {
+              width: 100%;
+              position: relative;
+              background-color:#ffff;
+              display:flex;
+              justify-content: center;
+              align-items: center;
+              }
+
+              
+        #image-container img {
+          width: 100%;
+        height:30vw;
+        }
+
+            
+            #prev-btn, #next-btn {
+              font-family: 'myfont';
+              font-weight: bold;
+              color: white;
+              cursor: pointer;
+              font-size: 1.5vw;
+              padding: 1vw;
+              height:3.8vw ;
+              width: 3.8vw;
+                background-color: rgba(0, 0, 0, 0.5);
+                border: none;
+                border-radius: 50%;
+                justify-content: center;
+              align-items: center;
+            }
+            
+            #prev-btn {
+                position: absolute;
+                left: 1vw;
+            }
+            
+            #next-btn {
+                position: absolute;
+                right: 1vw;
+            }
+       
+
+              #next-btn:hover {
+                background-color: #fff;
+                color:#074d31;
+              }
+            #prev-btn:hover {
+              background-color: #fff;
+              color:#074d31;
+          }
+
+        #dots-container {
+          width: 100%;
+          background-color:#ffff;
+          display: flex;
+          justify-content: center;
+          direction: rtl; 
+          margin-top: 1vw;
+        }
+            
+         
+
+            .dot {
+              width: 0.6vw;
+              height:0.6vw;
+              border-radius: 50%;
+              background-color: #074d31;
+              border-width: 0px;
+              margin: 0 1vw 1vw;
+              display: inline-block;
+              cursor: pointer;
+            }
+            .dot.active {
+              background-color: #a4e9cd;}
+            
+          
+            
+
+
+
+   
+
+          
+    /*mesage*/
+      .mesage{
+        width:100%;
+        display: flex;
+        flex-direction: row;
+        justify-self:center;
+        align-items: center;
+        margin-bottom: 1vw;
+      
+      }
+
+
+    
+
+      .mesage div{
+        width:90%;
+        margin-right:auto;
+        margin-left:auto;
+        background-color: #fff;
+        padding: 1vw;
+        text-align: center;
+      }
+       
+    
+
+      .mesage h1{
+        width:100%;
+        padding-bottom: 3vw;
+        color: #074d31;
+        font-family: 'myfont';
+        font-size: 2.2vw;
+        text-align: center;
+      }
+
+     
+
+      .mesage p{
+        width:100%;
+        color: #000;
+        font-family: 'myfont';
+        font-size: 1.5vw;
+        line-height: 1.5;
+        margin-bottom: 2vw;
+        text-align: justify;
+      }
+
+
+

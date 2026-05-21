@@ -1,0 +1,105 @@
+        
+            @font-face {
+              font-family: 'myfont';
+              src: url('../fonts/HacenTunisia.ttf');
+              font-weight: normal;
+              font-style: normal;
+              
+            }
+            main {
+                padding-top: 4vw;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin-bottom: 4vw;
+                            }
+
+                            
+
+
+                .container{
+                  width: 90%;
+                  background-color: white;
+                  padding: 1vw;
+                  box-shadow: 0 0 0.7vw rgba(0,0,0,0.5);
+                  display: flex;
+                  flex-direction: column;
+                  align-items: center;
+                }
+
+                .container div{
+                 width: 100%;
+                }
+
+                .container div .title{
+                    width: 100%;
+                  color:#074d31;
+                font-family:'myfont';
+                  font-size: 2vw;
+                  font-weight: bold;
+                  padding: 2vw;
+                    text-align: center;
+                }
+                    
+                .text_section{
+                  width: 90%;
+                  margin: 0% 4% 2% 4%;
+                  text-align: justify;
+                  font-size: 1.2vw;
+                }
+                table {
+                  width: 95%;
+          
+
+                }
+                
+                      
+                th, td {
+                  padding: 0.3vw;
+                  text-align: center;
+                  border-bottom: 0.1vw solid #000;
+                }
+
+                td{
+                  text-align: center;
+                  border: 1px  solid #000;
+                  font-family: 'myfont';
+                  font-size: 1vw;
+                  color:#000;
+                }
+                
+                th {
+                  border: 1px  solid #000;
+                  color: #fff;
+                  background-color:  #074d31;
+                  font-size: 1.2vw;
+                  text-align: center;
+                }
+
+                .seat{
+                  width: 100%;
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: center;
+                  direction: rtl;
+                }
+
+             .container button{
+              width: 4vw ;
+              height: 2vw;
+              margin: 0.3vw;
+              font-size: 1.3vw;
+              border-radius: 0.5vw;
+              border:0.1vw solid #000;
+              color: #074d31;
+              background-color: #ffff;
+            font-family:'myfont';
+                display: inline-flex;
+                justify-content: center;
+                align-items: center;
+              text-decoration: none;
+                }
+
+          td img{
+            width: 10vw;
+          }

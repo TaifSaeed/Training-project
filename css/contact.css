@@ -1,0 +1,102 @@
+main {
+    background-image: url(../images/Ads/403541.jpg);
+    background-size: cover;        /* تخلي الصورة تغطي العنصر بشكل متوازن */
+    background-position: center;   /* توسيط الصورة */
+    background-repeat: no-repeat;  /* منع التكرار */
+}
+.header{
+    text-align: center;
+    padding: 40px;
+    color:#074d31;
+}
+
+.header h1 {
+    margin: 0;
+}
+
+
+.container {
+    padding: 30px;
+     display: flex;
+    justify-content: center; 
+    align-items: center; 
+    width: 80%;
+    margin: auto;
+}
+
+.card {
+   
+    background: rgba(255, 255, 255, 0.704);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: 0.3s;
+         display: flex;
+        flex-direction: column;
+   
+}
+
+.card h2{
+          display: flex;
+    justify-content: center; 
+    align-items: center; 
+     font-size: 2vw;
+     padding-bottom: 3vw;
+     color: #074d31;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+
+.info-item {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+
+.info-item span {
+    margin-right: 10px;
+    font-size: 1.3vw;
+    
+}
+
+.info-item img {
+   width: 40px;
+    
+}
+
+
+.social2{
+      display: flex;
+        flex-direction: row;
+}
+
+
+.follow{
+    color: #074d31;
+    font-size: 1.3vw;
+}
+
+.social2 a  img{
+    margin-left: 30px;
+    width: 40px;
+}
+
+
+iframe {
+    width: 100%;
+    height: 200px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+
+
+
+
+
+

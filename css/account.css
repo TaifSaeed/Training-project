@@ -1,0 +1,159 @@
+@font-face {
+    font-family: 'myfont';
+    src: url('../fonts/HacenTunisia.ttf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+
+.container {
+    margin: 5vw auto 5vw auto;
+    max-width: 30vw;
+    padding: 2vw;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+    border-radius: 2vw;
+}
+
+.container h2 {
+    text-align: center;
+    margin-bottom: 2vw;
+    color:#074d31;
+    font-family: 'myfont';
+    font-size: 2vw;
+}
+
+.st{
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    justify-self:center;
+    align-items: center;
+}
+
+.buttons {
+ width: 80%;
+ margin: 2%;
+ padding: 1%;
+ height: 5vw;
+    font-size:1.4vw;
+    font-family: "myfont";
+    background-color: #fff;
+    border:none;
+ color:#074d31;
+ flex-direction:row;
+ justify-self:center;
+ align-items: center;
+ box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+
+
+}
+
+#c2  .st .buttons{
+    width: 50%;
+    height: 17vw;
+}
+
+
+form{
+    display: flex;
+    flex-direction: column;
+    justify-self:center;
+    align-items: center;
+
+}
+.form-group {
+    position: relative;
+    margin-bottom: 2vw;
+    width: 100%;
+}
+
+.form-group input,select {
+    width: 100%;
+    padding: 0.5vw;
+    font-size: 1.2vw;
+    border: 1px solid #000;
+    border-radius: 4px;
+    background-color: #fff;
+     outline: none;
+    font-family: 'myfont';
+}
+
+
+
+.form-group label {
+
+    background-color:transparent;
+    color: #000;
+    padding: 0 5px;
+    pointer-events: none;
+    font-size: 1vw;
+    font-family: 'myfont';
+}
+
+
+
+.form-group .la {
+
+    background-color:transparent;
+    color:#000;
+    padding: 0 5px;
+    pointer-events: none;
+    font-size: 1.2vw;
+    font-family: 'myfont';
+}
+
+
+input[type="submit"] {
+    background-color: #074d31;
+    color: white;
+    border: none;
+    padding: 0.7vw;
+    cursor: pointer;
+    width: 90%;
+    font-family: 'myfont';
+    font-size: 1.2vw;
+   border-radius: 20px;
+}
+
+
+
+
+
+textarea{
+    width: 100%;
+    padding: 0.5vw;
+    font-size: 1.2vw;
+    border: 1px solid #000;
+    border-radius: 4px;
+    background-color: #fff;
+    transition: border-color 0.3s;
+    outline: none;
+    font-family: 'myfont';
+    height: 7vw;
+}
+
+
+.hide{
+    display: none;
+}
+
+
+
+.form-group textarea:focus + label,
+.form-group textarea:not(:placeholder-shown) + label {
+    top: -1vw;
+    left: 1vw;
+    font-size: 0.9vw;
+    color:  #02085c;
+}
+
+
+.url-login{
+    margin: 0.5vw;
+    display: flex;
+    flex-direction: row;
+    justify-self:center;
+    align-items: center;
+}
+

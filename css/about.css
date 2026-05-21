@@ -1,0 +1,42 @@
+          header {
+            background: #074d31;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        } 
+
+               header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .section h2 {
+            margin-top: 0;
+            color: #074d31;
+            font-size: 22px;
+        }
+  
+
+       main ul {
+            padding-right: 20px;
+        }
+
+     main ul li {
+            margin-bottom: 10px;
+        }
+
+  
